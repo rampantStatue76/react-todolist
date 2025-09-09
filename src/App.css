@@ -1,0 +1,105 @@
+.app {
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 600px;
+  background-color: #eee;
+  border-radius: 10px;
+}
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    text-align: center;
+  }
+  button {
+    width: 80px;
+    height: 30px;
+  }
+}
+
+
+/* 添加待办事项 */
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+
+  .todo-input {
+    flex: 1;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+  }
+}
+/* 过滤按钮 */
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 10px;
+  
+  button {
+    background-color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 8px;
+    transform: all 0.2s;
+  }
+
+  .active {
+    background-color: #3498db;
+    color: #fff;
+  }
+}
+
+/* todo-item */
+.todo-item {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  border-radius: 5px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  .todo-input {
+  flex: 1;
+  }
+
+  .todo-content {
+    flex: 1;
+  }
+
+  .created-at {
+    font-size: 0.8rem;
+    color: #7f8c8d;
+  }
+
+  .edit-button {
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+  }
+
+  .delete-button {
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+  }
+}
+.todo-completed {
+  .todo-content{
+    text-decoration: line-through;
+  }
+  background-color: #fafbfb;
+}
+
+/* .empty */
+.empty {
+  text-align: center;
+  padding: 40px;
+  color: #3498db;
+}
